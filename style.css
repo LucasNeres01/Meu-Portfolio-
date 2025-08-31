@@ -1,0 +1,86 @@
+/* Importação de fonte do Google Fonts - 'Inter' é moderna e legível */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+/* Estilos globais e do corpo */
+body {
+    font-family: 'Inter', sans-serif; /* Fonte moderna e limpa */
+    margin: 0;
+    padding: 0;
+    background-color: #f4f7f6; /* Um cinza muito claro, quase branco, para suavidade */
+    color: #333d47; /* Um cinza escuro para o texto, mais suave que o preto puro */
+    line-height: 1.6; /* Melhora a legibilidade do texto longo */
+}
+
+/* Cabeçalho */
+header {
+    background-color: #1a202c; /* Um azul marinho escuro ou preto chumbo para um visual premium */
+    color: #ecf0f1; /* Branco suave para o texto do cabeçalho */
+    padding: 3rem 2rem; /* Aumenta o espaçamento interno para destaque */
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15); /* Sombra mais pronunciada para profundidade */
+}
+
+/* Seções principais */
+section {
+    padding: 3rem 2rem; /* Espaçamento generoso entre as seções */
+    max-width: 960px; /* Aumenta um pouco a largura máxima do conteúdo */
+    margin: auto; /* Centraliza o conteúdo */
+}
+
+/* Títulos das seções */
+h2 {
+    color: #2c5282; /* Um azul médio elegante como cor de destaque para títulos */
+    border-bottom: 2px solid #e0e6ed; /* Linha sutil para separar as seções */
+    padding-bottom: 1rem;
+    font-weight: 600; /* Títulos um pouco mais fortes */
+    margin-bottom: 2rem; /* Mais espaço abaixo do título */
+}
+
+/* Container de projetos */
+.projetos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); /* Ajusta o tamanho mínimo dos cards para melhor responsividade */
+    gap: 2rem; /* Aumenta o espaço entre os cards */
+}
+
+/* Card de projeto individual */
+.projeto {
+    background-color: white;
+    padding: 1.8rem; /* Aumenta o preenchimento interno dos cards */
+    border-radius: 12px; /* Cantos mais arredondados para um toque moderno */
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08); /* Sombra mais suave e difundida */
+    transition: transform 0.3s ease, box-shadow 0.3s ease; /* Transições suaves para interatividade */
+}
+
+.projeto:hover {
+    transform: translateY(-8px); /* Eleva o card ao passar o mouse */
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15); /* Sombra mais intensa no hover */
+}
+
+.projeto h3 {
+    margin-top: 0;
+    color: #2d3748; /* Cor para os títulos dos projetos */
+    margin-bottom: 1rem;
+}
+
+/* Rodapé */
+footer {
+    background-color: #1a202c; /* Mesma cor do cabeçalho */
+    color: #ecf0f1;
+    text-align: center;
+    padding: 1.5rem;
+    margin-top: 4rem; /* Mais espaço antes do rodapé */
+    font-size: 0.9rem; /* Fonte um pouco menor para o copyright */
+}
+
+/* Links */
+a {
+    color: #3182ce; /* Um azul vibrante e amigável para links */
+    text-decoration: none;
+    transition: color 0.3s ease, text-decoration 0.3s ease; /* Transições suaves para links */
+}
+
+a:hover {
+    color: #2c5282; /* Uma tonalidade mais escura no hover */
+    text-decoration: underline;
+}
